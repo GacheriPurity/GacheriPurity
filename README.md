@@ -1,5 +1,10 @@
-## Hi there 👋
+# Hi, I'm Purity Gacheri
 
+I am a dedicated and motivated individual from Meru, Kenya, with a strong interest in technology, business, and continuous personal development.  
+I take pride in being organized, disciplined, and goal-oriented, with a commitment to learning and improving in every task I undertake.  
+I am seeking opportunities to apply my skills, grow professionally, and contribute positively to any team or organization I become part of.
+
+Contact: 0115850618 | gacheripurity969@gmail.com
 <!--
 **GacheriPurity/GacheriPurity** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
